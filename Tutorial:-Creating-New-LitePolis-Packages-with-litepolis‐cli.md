@@ -14,7 +14,7 @@ Before we start our coding adventure, let's do a quick check of our toolkit. Mak
 
 * ✅ **Python & pip:** The heart of our operation.
 * ✅ **Git:** For version control magic.
-* ✅ **`litepolis-cli`:** Our main tool! (If not installed, try `pip install litepolis-cli`).
+* ✅ **`litepolis-cli`:** Our main tool! (If not installed, try `pip install litepolis`).
 * ✅ **`gitpython`:** The CLI uses this behind the scenes. (Maybe install with `pip install gitpython` if you hit errors later).
 
 Got 'em all? Awesome!
